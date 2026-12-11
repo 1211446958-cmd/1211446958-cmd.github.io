@@ -74,7 +74,7 @@
   }
 
   /* ---------- 导航高亮 ---------- */
-  const sections = ['about', 'experience', 'works', 'insights', 'contact']
+  const sections = ['about', 'experience', 'works', 'videos', 'insights', 'contact']
     .map(function (id) { return document.getElementById(id); })
     .filter(Boolean);
   if ('IntersectionObserver' in window) {
